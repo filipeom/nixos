@@ -15,7 +15,7 @@
           gamma = 0.95;
         }
         {
-          time = "18:55";
+          time = "16:30";
           temperature = 4500;
           gamma = 0.8;
         }
