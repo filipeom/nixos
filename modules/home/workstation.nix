@@ -44,7 +44,7 @@
     texliveFull
     zathura
     evince
-    zotero
+    # zotero
   ];
 
   # Standard desktop user directories, mapped onto the flat home layout.
