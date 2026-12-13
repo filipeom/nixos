@@ -18,6 +18,7 @@
     slack
     zulip
     google-chrome
+    firefox
     deltachat-desktop
 
     # Development
