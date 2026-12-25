@@ -274,7 +274,7 @@
         ''"vessel-02.home.arpa. IN A 192.168.1.111"''
         ''"cloud.filipeom.dev. IN A 192.168.1.111"''
         ''"plex.filipeom.dev. IN A 192.168.1.111"''
-        ''"grafana.filipeom.dev. IN A 194.168.1.111"''
+        ''"grafana.filipeom.dev. IN A 192.168.1.111"''
       ];
     };
     settings.forward-zone = [ { name = "."; forward-addr = [ "1.1.1.1" "1.0.0.1" ]; } ];
